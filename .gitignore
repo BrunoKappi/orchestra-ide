@@ -24,3 +24,22 @@ dist-ssr
 *.sw?
 
 graphify-out/
+# TypeScript cache
+*.tsbuildinfo
+
+# Environment variables
+.env
+.env.*
+!.env.example
+.env.local
+
+# Nesting, Graphify & AI Agents
+.agents/
+kb_database.md
+configFiles
+agentsIgnore
+git
+.antigravityignore
+.claudeignore
+.geminiignore
+.graphifyignore
